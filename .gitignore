@@ -1,0 +1,18 @@
+
+# macOS 系統檔案
+.DS_Store
+
+# Python 快取
+__pycache__/
+*.pyc
+
+# Python 虛擬環境
+.venv/
+venv/
+
+# 本機會員資料
+members.json
+
+# 本機環境設定與密鑰
+.env
+.env.*
